@@ -26,7 +26,7 @@ $cipher = SimpleCipher->new; # begin: 8143c684-6df6-46ba-bd1f-dea8fcb5d265
 is(
     $cipher->decode( $cipher->encode("abcdefghij") ),
     "abcdefghij",
-    "Random key cipher: Is reversible. I.e., if you apply decode in a encoded result, you must see the same plaintext encode parameter as a result of the decode method",
+    "Random key cipher: Is reversible. I.e., if you apply decode to an encoded result, you must see the same plaintext encode parameter as a result of the decode method",
 ); # end: 8143c684-6df6-46ba-bd1f-dea8fcb5d265
 
 $cipher = SimpleCipher->new; # begin: defc0050-e87d-4840-85e4-51a1ab9dd6aa
@@ -54,7 +54,7 @@ $cipher = SimpleCipher->new( key => "abcdefghij" ); # begin: 70a16473-7339-43df-
 is(
     $cipher->decode( $cipher->encode("abcdefghij") ),
     "abcdefghij",
-    "Substitution cipher: Is reversible. I.e., if you apply decode in a encoded result, you must see the same plaintext encode parameter as a result of the decode method",
+    "Substitution cipher: Is reversible. I.e., if you apply decode to an encoded result, you must see the same plaintext encode parameter as a result of the decode method",
 ); # end: 70a16473-7339-43df-902d-93408c69e9d1
 
 $cipher = SimpleCipher->new( key => "iamapandabear" ); # begin: 69a1458b-92a6-433a-a02d-7beac3ea91f9
