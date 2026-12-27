@@ -1,5 +1,7 @@
 package InventoryManagement;
 
+use v5.44;
+
 sub create_inventory ($items) {
     my %inventory;
     return \%inventory;

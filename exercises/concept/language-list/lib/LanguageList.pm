@@ -1,5 +1,7 @@
 package LanguageList;
 
+use v5.44;
+
 our @Languages;
 
 sub add_language ($language) {
