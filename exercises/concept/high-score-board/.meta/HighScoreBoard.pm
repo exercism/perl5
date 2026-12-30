@@ -1,5 +1,7 @@
 package HighScoreBoard;
 
+use v5.40;
+
 our %Scores;
 
 sub set_player_scores (%new_scores) {
